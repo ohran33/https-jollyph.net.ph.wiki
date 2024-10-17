@@ -1,4 +1,4 @@
-Jollyph is a dynamic gaming platform that captivates players with its diverse array of games, emphasizing social interaction and creativity. In this article, we’ll introduce the different types of games available on Jollyph and explore strategies for enjoying the gaming experience, focusing on free combinations and expansions within various genres.
+Jollyph is a dynamic gaming platform that captivates players with its diverse array of games, emphasizing social interaction and creativity. In this article, we’ll introduce the different types of games available on [JollyPH](https://jollyph.net.ph) and explore strategies for enjoying the gaming experience, focusing on free combinations and expansions within various genres.
 
 **Types of Games on Jollyph**
 1. Puzzle Games: Jollyph offers a variety of puzzle games that challenge players to think critically and solve problems. These games often feature colorful graphics and engaging mechanics, making them perfect for both casual and competitive play.
